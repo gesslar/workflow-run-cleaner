@@ -29,7 +29,7 @@
   },
   "devDependencies": {
     "@gesslar/uglier": "^2.4.2",
-    "@vercel/ncc": "^0.45.0",
-    "eslint": "^10.16.0"
+    "@vercel/ncc": "^0.45.1",
+    "eslint": "^10.17.0"
   }
 }
